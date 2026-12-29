@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#141213</color>
+    <color name="card_dark">#211D1E</color>
+    <color name="card_border">#3E2429</color>
+    <color name="accent_orange">#E3651D</color>
+    <color name="accent_crimson">#750E21</color>
+    <color name="connected_lime">#BED754</color>
+    <color name="text_primary">#F6F3EF</color>
+    <color name="text_secondary">#ACA3A0</color>
+</resources>

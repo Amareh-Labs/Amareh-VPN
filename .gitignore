@@ -1,0 +1,30 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+dist/
+
+# Gradle & IDE
+.gradle/
+build/
+app/build/
+.idea/
+*.iml
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing keys (NEVER commit release keystores)
+*.jks
+*.keystore
+keystore.properties
+
+# Large native prebuilt binary (download from 2dust/AndroidLibXrayLite v26.12.22 into app/libs/)
+# Keep commented if you want it ignored; uncommented so repo stays fast & clean
+app/libs/*.aar
+
+# OS junk
+.DS_Store
+Thumbs.db
